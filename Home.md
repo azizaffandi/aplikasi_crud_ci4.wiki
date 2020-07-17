@@ -50,4 +50,42 @@ Langkah-langkah dalam pembuatan aplikasi crud ci4.
 
 13. Berikut tampilan ketika akan melakukan login.
 
+![13](https://user-images.githubusercontent.com/62317116/87740611-cd6f2f00-c80c-11ea-8802-5b5253817461.JPG)
+
+14. Berikut tampilan ketika berhasil melakukan login
+
+![14](https://user-images.githubusercontent.com/62317116/87741028-c137a180-c80d-11ea-8dc9-17c034f0d72a.JPG)
+
+15. Selanjtnya saya akan mencoba menambahkan data.
+
+![15](https://user-images.githubusercontent.com/62317116/87742350-b6cad700-c810-11ea-91fc-0484b216348e.JPG)
+
+16. Tampilan dari hasil menambahkan data.
+
+![16](https://user-images.githubusercontent.com/62317116/87741652-3bb4f100-c80f-11ea-9002-909f8763b59a.JPG)
+
+17. Sekarang saya akan mencoba menghapus data yang baru dibuat.
+    sebelum dihapus muncul alert terlebih dahulu.
+
+![17](https://user-images.githubusercontent.com/62317116/87741806-951d2000-c80f-11ea-9a45-9b23228163f6.JPG)
+
+   Dan data yang tadi dibuat sudah terhapus.
+
+![18](https://user-images.githubusercontent.com/62317116/87741878-bc73ed00-c80f-11ea-8718-f81d378a5867.JPG)
+
+18. Sekarang saya akan mencoba mengedit data.
+
+![19](https://user-images.githubusercontent.com/62317116/87742006-08bf2d00-c810-11ea-9489-0df86dee86f0.JPG)
+
+   Tampilan ketika data sudah berhasil di edit.
+
+![20](https://user-images.githubusercontent.com/62317116/87742099-3dcb7f80-c810-11ea-93fb-a36164ec68aa.JPG)
+
+**Sekian dan terimakasih.**
+
+
+
+
+
+
 
