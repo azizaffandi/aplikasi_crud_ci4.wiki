@@ -56,7 +56,7 @@ Langkah-langkah dalam pembuatan aplikasi crud ci4.
 
 ![14](https://user-images.githubusercontent.com/62317116/87741028-c137a180-c80d-11ea-8dc9-17c034f0d72a.JPG)
 
-15. Selanjtnya saya akan mencoba menambahkan data.
+15. Selanjutnya saya akan mencoba menambahkan data.
 
 ![15](https://user-images.githubusercontent.com/62317116/87742350-b6cad700-c810-11ea-91fc-0484b216348e.JPG)
 
